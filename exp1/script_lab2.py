@@ -44,7 +44,7 @@ def residui_lin(x, y, dx, dy, m ,q):
 
 #----GRAFICO RESIDUI DI UN FIT CON ERRORE SOLO SU Y----
 def residui_y(y, f_teo, dy):
-    return (y-f_teo)/np.sqrt(dy)
+    return (y-f_teo)/(dy)
 
 def peso(dy):
     return 1/dy**2
